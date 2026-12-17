@@ -3689,6 +3689,17 @@ export default function Sidebar({ routeReveal }: { routeReveal: SidebarRouteReve
   return (
     <SidebarFolderDrop>
       <SidebarChromeHeader isElectron={isElectron} />
+      {!isElectron && (
+        <a
+          href="/bob3.html"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mx-3 my-2 flex items-center justify-between rounded-md bg-[#124ff5] px-3 py-2 text-sm font-semibold text-white hover:bg-[#093acc]"
+        >
+          <span>Bob3 Code</span>
+          <span>Bobcoins ↗</span>
+        </a>
+      )}
       <SidebarContent
         ref={sidebarContentRef}
         className={cn(

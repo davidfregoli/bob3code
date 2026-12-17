@@ -1,3 +1,20 @@
+<p align="center"><img src="./assets/bob3-logo.png" width="112" alt="Bob giving a thumbs up"></p>
+
+<h1 align="center">Bob3 Code</h1>
+<p align="center"><strong>Ship code. Expense Bob.</strong></p>
+<p align="center"><a href="https://davidfregoli.github.io/bob3code/"><strong>Launch Bob3 Code ↗</strong></a></p>
+
+Fix a typo for 420 Bobcoins, check your Bob Factor in Bobalytics, and print a receipt for Finance. Your choice was mandatory.
+
+The standalone playground runs JavaScript in your browser. Try “replace world with Bob”, apply the diff, then run the file. Only run code you trust. Edits and spending are saved locally. The commands are scripted, the currency is fictional, and nobody actually emails your manager.
+
+This independent parody is unaffiliated with IBM or T3 Tools. The web sidebar opens [the playground](apps/web/public/bob3.html) in a separate tab. GitHub Pages serves the same file as `index.html` on the `gh-pages` branch. The full coding agent still uses the upstream setup below.
+
+---
+
+<details>
+<summary>Original T3 Code README and setup</summary>
+
 <p align="center">
   <a href="https://t3.codes">
     <img src="./assets/prod/t3-black-web-icon-192x192.png" width="80" height="80" alt="T3 Code logo" />
@@ -121,3 +138,5 @@ If you fork, redistribute, or build on T3 Code's source code:
 Using our name, wordmark, logo, or branding in a way that suggests official status or affiliation is trademark infringement and unlawful. **Any project indicating or implying that it is an official version of T3 Code when it is not will be pursued to the full extent of the law.**
 
 See [TRADEMARK.md](./TRADEMARK.md) for the full trademark and branding policy.
+
+</details>
